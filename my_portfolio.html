@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nikhil D - Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(190deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            display: flex;
+            min-height: 100vh;
+            background: linear-gradient(190deg, #667eea 0%, #764ba2 100%);
+        }
+
+        .left-section {
+            flex: 1.5;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px;
+            padding-right: 0px;
+            color: #e0e5e7;
+        }
+
+        .content {
+            text-align: left;
+        }
+
+        .greeting {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        .name {
+            font-size: 48px;
+            font-weight: bold;
+            margin-bottom: 30px;
+            color: #e0e5e7;
+        }
+
+        .right-section {
+            flex: 1.5;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding-right: 50px;
+            padding-left: 0px;
+        }
+
+        .profile-photo {
+            width: 350px;
+            height: 350px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid white;
+            object-position: center top;
+            justify-content: left;
+        }
+
+        .profile-photo .img {
+            border-radius: 50%;
+        }
+
+
+        nav {
+            position: fixed;
+            right: 40px;
+            top: 50%;
+            transform: translateY(-50%);
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+            padding: 10px 20px;
+            border: 2px solid white;
+            border-radius: 25px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background: white;
+            color: #667eea;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+
+            nav {
+                position: static;
+                transform: none;
+                flex-direction: row;
+                justify-content: center;
+                margin: 20px 0;
+                display: none;
+            }
+
+            .name {
+                font-size: 36px;
+            }
+
+            .profile-photo {
+                width: 200px;
+                height: 200px;
+            }
+
+            .right-section {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+
+<body>
+    <div class="container" id="home">
+        <header>
+            <h1 style="color: white; padding: 20px;">Portfolio</h1>
+        </header>
+        <div class="left-section">
+
+
+
+            <div class="content">
+
+                <p class="greeting">Hello, it's me</p>
+                <h1 class="name">NIKHIL desetti</h1>
+                <h3>Student at Dayananda Sager University | 2nd Year CSE AIML</h3>
+                <h3> "The future belongs to those who believe in the beauty of their dreams." - Eleanor Roosevelt</h3>
+            </div>
+        </div>
+
+        <div class="right-section">
+            <img src="generated-image (2).png" alt="Nikhil D" class="profile-photo">
+        </div>
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <section id="about" class="about-section">
+        <div class="about-container">
+            <h2>About Me</h2>
+            <p>I'm a passionate second-year Computer Science student specializing in AI and Machine Learning at
+                Dayananda Sagar University. I'm dedicated to building innovative solutions and continuously learning new
+                technologies.</p>
+            <p>My interests include machine learning, web development, and problem-solving. I enjoy collaborating with
+                others and taking on challenging projects that push my skills to the next level.</p>
+        </div>
+    </section>
+
+    <style>
+        .about-section {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px;
+            background: linear-gradient(190deg, #764ba2 0%, #667eea 100%);
+            color: white;
+        }
+
+        .about-container {
+            max-width: 800px;
+            text-align: center;
+        }
+
+        .about-section h2 {
+            font-size: 48px;
+            margin-bottom: 30px;
+            font-weight: bold;
+        }
+
+        .about-section p {
+            font-size: 18px;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+    </style>
+    <section id="skills" class="skills-section">
+        <div class="skills-container">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>Programming Languages</h3>
+                    <ul>
+                        <li>Python</li>
+                        <li>Java</li>
+                        <li>C</li>
+                        <li>JavaScript</li>
+                    </ul>
+                </div>
+                <div class="skill-card">
+                    <h3>Web Development</h3>
+                    <ul>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                        <li>Responsive Design</li>
+                    </ul>
+                </div>
+                <div class="skill-card">
+                    <h3>Machine Learning</h3>
+                    <ul>
+                        <li>TensorFlow</li>
+                        <li>Pandas</li>
+                        <li>NumPy</li>
+                        <li>Scikit-learn</li>
+                    </ul>
+                </div>
+                <div class="skill-card">
+                    <h3>Tools & Platforms</h3>
+                    <ul>
+                        <li>Git & GitHub</li>
+                        <li>VS Code</li>
+                        <li>Jupyter Notebook</li>
+                        <li>SQL</li>
+                        <li>Docker</li>
+
+                    </ul>
+
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <style>
+        .skills-section {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px;
+            background: linear-gradient(190deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .skills-container {
+            max-width: 1000px;
+            width: 100%;
+        }
+
+        .skills-section h2 {
+            font-size: 48px;
+            margin-bottom: 50px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .skill-card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 10px;
+            backdrop-filter: blur(10px);
+            transition: 0.3s;
+        }
+
+        .skill-card:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateY(-5px);
+        }
+
+        .skill-card h3 {
+            font-size: 22px;
+            margin-bottom: 15px;
+        }
+
+        .skill-card ul {
+            list-style: none;
+        }
+
+        .skill-card li {
+            font-size: 16px;
+            margin-bottom: 10px;
+            padding-left: 15px;
+            position: relative;
+        }
+
+        .skill-card li:before {
+            content: "▸";
+            position: absolute;
+            left: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+    <section id="projects" class="projects-section">
+        <div class="projects-container">
+            <h2>Projects</h2>
+            <div class="project-card">
+                <h3>Portfolio Website</h3>
+                <p>This project showcases my web development skills, including responsive design and modern web
+                    technologies.</p>
+                <a href="your-portfolio-link.html" target="_blank">View Project</a>
+            </div>
+            <div class="project-card">
+                <h3>AI-Based Plant Disease Detection</h3>
+                <p>This project utilizes machine learning algorithms to identify and classify plant diseases from
+                    images.</p>
+                <a href="your-ml-project-link.html" target="_blank">View Project</a>
+            </div>
+        </div>
+    </section>
+
+    <style>
+        .projects-section {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px;
+            background: linear-gradient(190deg, #764ba2 0%, #667eea 100%);
+            color: white;
+        }
+
+        .projects-container {
+            max-width: 800px;
+            text-align: center;
+        }
+
+        .projects-section h2 {
+            font-size: 48px;
+            margin-bottom: 30px;
+            font-weight: bold;
+        }
+
+        .project-card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateY(-5px);
+        }
+
+        .project-card h3 {
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+
+        .project-card a {
+            color: #667eea;
+            text-decoration: underline;
+        }
+    </style>
+    <section id="contact" class="contact-section">
+        <div class="contact-container">
+            <h2>Contact Me</h2>
+            <p>If you'd like to get in touch, feel free to reach out via email or connect with me on social media!</p>
+            <form action="#" method="post">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <style>
+        .contact-section {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px;
+            background: linear-gradient(190deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .contact-container {
+            max-width: 600px;
+            text-align: center;
+        }
+
+        .contact-section h2 {
+            font-size: 48px;
+            margin-bottom: 30px;
+            font-weight: bold;
+        }
+
+        .contact-section p {
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        input,
+        textarea {
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        button {
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            background-color: white;
+            color: #667eea;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #667eea;
+            color: white;
+        }
+    </style>
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2024 Nikhil Desetti. All rights reserved.</p>
+            <div class="social-links">
+                <a href="https://github.com" target="_blank">GitHub</a>
+                <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+                <a href="https://twitter.com" target="_blank">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <style>
+        .footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            border-top: 2px solid #667eea;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer p {
+            margin-bottom: 15px;
+            font-size: 14px;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .social-links a {
+            color: #667eea;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .social-links a:hover {
+            color: white;
+        }
+    </style>
+</body>
+
+</html>
